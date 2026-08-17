@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_totobs_missing_freq",
+  "source_file": "UPdated.sas",
+  "source_blob_sha": "2dfa784e804d865c7da6c0277460055f9faf63dc",
+  "source_commit": "3124029c5b9d65a9727c99110b5e4046f5da54c6",
+  "notes": "Lines 76-101 of UPdated.sas: the repo's own %totobs macro (OPEN/ATTRN/CLOSE row count via %sysfunc), an NMISS-based missing-value count, and PROC FREQ (unrestricted, then Category /missing). Kept verbatim, run against an inline sample of the repo's real merged-sales columns (CustomerID, Category, Price, Quantity, Source) with two Price values deliberately left missing so /missing and NMISS have real gaps to report, mirroring the source data."
+}

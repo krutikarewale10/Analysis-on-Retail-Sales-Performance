@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_uni_analysis_num_macro",
+  "source_file": "univariate_analysis.sas",
+  "source_blob_sha": "945f5282a3581b9b91b79e18b4cc74594ff2240a",
+  "source_commit": "3124029c5b9d65a9727c99110b5e4046f5da54c6",
+  "notes": "The repo's own %UNI_ANALYSIS_NUM macro (univariate_analysis.sas), %included and called from UPdated.sas line 152 as %UNI_ANALYSIS_NUM(k.MergedRecords,Price). Macro body copied verbatim; the %include of a Windows absolute path is replaced by inlining the definition (the runner uploads one script's text, no filesystem to %include from). Called twice (Price, Quantity) against an inline sample of the repo's real Price/Quantity values, matching the call site's own argument shape."
+}

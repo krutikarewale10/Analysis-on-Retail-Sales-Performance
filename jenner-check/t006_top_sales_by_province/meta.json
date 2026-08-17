@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_top_sales_by_province",
+  "source_file": "UPdated.sas",
+  "source_blob_sha": "2dfa784e804d865c7da6c0277460055f9faf63dc",
+  "source_commit": "3124029c5b9d65a9727c99110b5e4046f5da54c6",
+  "notes": "Lines 188-204 of UPdated.sas: PROC SQL outobs=10 aggregation (SUM(Price) grouped by Prov, ordered descending) followed by PROC SGPLOT hbar - the repo's top-10-province-by-sales chart. Kept verbatim, run against an inline sample of the repo's real merged-sales rows (CustomerID, Price, Prov) spanning five real provinces (ON, BC, AB, QC, MB) from the data."
+}

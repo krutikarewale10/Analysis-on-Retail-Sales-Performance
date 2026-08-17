@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-17T09:49:00Z",
+  "_captured_run_id": "r_636620b77e5e455686303a4028885ba0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote MergedRecords (25 rows, 3 columns).",
+    "NOTE: Table Sales_Province created.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "TOP 10 PROVINCE WITH HIGHEST SALES"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_merge_join_datefields",
+  "source_file": "UPdated.sas",
+  "source_blob_sha": "2dfa784e804d865c7da6c0277460055f9faf63dc",
+  "source_commit": "3124029c5b9d65a9727c99110b5e4046f5da54c6",
+  "notes": "Lines 34-70 of UPdated.sas: PROC SQL inner join of transaction_history to transaction on CustomerID, then Date/Month/Year derived from OrderDate via DATEPART/INTNX/YEAR. PROC IMPORT calls swapped for two inline DATALINES blocks sampled from the repo's real transaction rows (CustomerID, Source, Category, Price, Quantity, City, Prov), with an OrderDate datetime column added so the date-derivation logic runs unmodified."
+}

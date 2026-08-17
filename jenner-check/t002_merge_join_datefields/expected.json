@@ -1,0 +1,27 @@
+{
+  "_captured_at": "2026-08-17T09:41:00Z",
+  "_captured_run_id": "r_b5fd7410b0b24c159edf9d545ca044fb",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table MergedRecords created.",
+    "NOTE: Wrote MergedRecords (8 rows, 10 columns).",
+    "NOTE: Wrote MergedRecords (8 rows, 11 columns).",
+    "NOTE: Wrote MergedRecords (8 rows, 12 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable ordernumber already exists on file WORK.MERGEDRECORDS.",
+      "Variable source already exists on file WORK.MERGEDRECORDS.",
+      "Variable category already exists on file WORK.MERGEDRECORDS.",
+      "Variable customerid already exists on file WORK.MERGEDRECORDS.",
+      "Variable price already exists on file WORK.MERGEDRECORDS.",
+      "Variable quantity already exists on file WORK.MERGEDRECORDS."
+    ]
+  }
+}

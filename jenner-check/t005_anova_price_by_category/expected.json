@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-08-17T09:47:00Z",
+  "_captured_run_id": "r_523cf9049c134c098d496c7cefc2a850",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote MergedRecords (18 rows, 4 columns).",
+    "NOTE: PROC ANOVA: 18 observations, 1 effects analyzed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "The ANOVA Procedure",
+    "Dependent Variable: Price",
+    "Pr > F"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

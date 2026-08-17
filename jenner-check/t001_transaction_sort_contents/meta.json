@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_transaction_sort_contents",
+  "source_file": "UPdated.sas",
+  "source_blob_sha": "2dfa784e804d865c7da6c0277460055f9faf63dc",
+  "source_commit": "3124029c5b9d65a9727c99110b5e4046f5da54c6",
+  "notes": "Lines 1-14 of UPdated.sas: import the EC90 transaction extract, PROC PRINT/PROC CONTENTS to inspect it, PROC SORT by CustomerID. PROC IMPORT swapped for an inline DATALINES block sampled from the repo's actual ec90 data.csv (12 real rows, real columns) since the runner uploads script text only."
+}

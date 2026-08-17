@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA transaction
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote transaction (12 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=transaction
+
+NOTE: PROC PRINT completed: 12 observations printed, 10 variables
+NOTE: PROC CONTENTS data=transaction
+
+NOTE: PROC CONTENTS completed: 12 observations, 10 variables
+NOTE: PROC SORT data=transaction
+
+NOTE: Read 12 rows from transaction.
+NOTE: Wrote transaction (12 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=transaction
+
+NOTE: PROC PRINT completed: 12 observations printed, 10 variables
