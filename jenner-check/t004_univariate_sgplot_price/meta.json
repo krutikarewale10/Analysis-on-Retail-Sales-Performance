@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_univariate_sgplot_price",
+  "source_file": "UPdated.sas",
+  "source_blob_sha": "2dfa784e804d865c7da6c0277460055f9faf63dc",
+  "source_commit": "3124029c5b9d65a9727c99110b5e4046f5da54c6",
+  "notes": "Lines 109-123 of UPdated.sas: PROC UNIVARIATE with a HISTOGRAM statement on Price, then PROC FREQ + PROC SGPLOT VBAR on Source. Kept verbatim, run against an inline sample of the repo's real transaction_history rows (CustomerID, Price, Source)."
+}

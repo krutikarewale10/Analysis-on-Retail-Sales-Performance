@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA MergedRecords
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote MergedRecords (25 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table Sales_Province created.
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to TOP 10 PROVINCE WITH HIGHEST SALES.
+NOTE: PROC SGPLOT data=Sales_Province
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

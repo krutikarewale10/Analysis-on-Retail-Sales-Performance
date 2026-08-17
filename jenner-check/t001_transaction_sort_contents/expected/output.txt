@@ -1,0 +1,57 @@
+
+  Obs  OrderNumber           City  Prov  OrderFirstTime   Source  ItemCode  Category  CustomerID    Price  Quantity
+-----  -----------  -------------  ----  --------------  -------  --------  --------  ----------  -------  --------
+    1  X6612539     HAMILTON       ON    N               WEB      601535    EC90         7236714  1299.99         1
+    2  X6612217     TORONTO        ON    N               WEB      601535    EC90        25800277  1299.99         1
+    3  X6611391     STONEY_CREEK   ON    N               WEB      601535    EC90        25222613  1299.99         1
+    4  X6612192     SCARBOROUGH    ON    Y               WEB      601535    EC90        36341568  1299.99         1
+    5  X6611464     RED_DEER       AB    N               WEB      601535    EC90        30008726  1599.99         1
+    6  R4335156     RICHMOND_HILL  ON    N               REGULAR  601535    EC90         4630885  1299.99         1
+    7  R4335223     VICTORIA       BC    N               REGULAR  601535    EC90          543215  1299.99         1
+    8  R4335134     SCARBOROUGH    ON    Y               REGULAR  601535    EC90        36155893  1299.99         1
+    9  R4336813     SMITHS_FALLS   ON    N               REGULAR  601535    EC90         2749224  1299.99         1
+   10  X6611370     MISSISSAUGA    ON    N               IVR      601535    EC90        24020034  5199.96         4
+   11  X6611965     WINNIPEG       MB    N               IVR      601535    EC90      1135188728  1299.99         1
+   12  X6612178     CALGARY        AB    N               IVR      601535    EC90         4839866  1299.99         1
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: transaction
+Observations:  12
+Variables:     10
+
+Variables (in alphabetical order):
+
+  #  Variable        Type    Len  Format  Label
+---  --------------  ----  -----  ------  -----
+  1  Category        Char      4          
+  2  City            Char     20          
+  3  CustomerID       Num      8          
+  4  ItemCode        Char     10          
+  5  OrderFirstTime  Char      1          
+  6  OrderNumber     Char     10          
+  7  Price            Num      8          
+  8  Prov            Char      2          
+  9  Quantity         Num      8          
+ 10  Source          Char     10          
+
+-------------------------------------------------------------------------------
+
+
+  Obs  OrderNumber           City  Prov  OrderFirstTime   Source  ItemCode  Category  CustomerID    Price  Quantity
+-----  -----------  -------------  ----  --------------  -------  --------  --------  ----------  -------  --------
+    1  R4335223     VICTORIA       BC    N               REGULAR  601535    EC90          543215  1299.99         1
+    2  R4336813     SMITHS_FALLS   ON    N               REGULAR  601535    EC90         2749224  1299.99         1
+    3  R4335156     RICHMOND_HILL  ON    N               REGULAR  601535    EC90         4630885  1299.99         1
+    4  X6612178     CALGARY        AB    N               IVR      601535    EC90         4839866  1299.99         1
+    5  X6612539     HAMILTON       ON    N               WEB      601535    EC90         7236714  1299.99         1
+    6  X6611370     MISSISSAUGA    ON    N               IVR      601535    EC90        24020034  5199.96         4
+    7  X6611391     STONEY_CREEK   ON    N               WEB      601535    EC90        25222613  1299.99         1
+    8  X6612217     TORONTO        ON    N               WEB      601535    EC90        25800277  1299.99         1
+    9  X6611464     RED_DEER       AB    N               WEB      601535    EC90        30008726  1599.99         1
+   10  R4335134     SCARBOROUGH    ON    Y               REGULAR  601535    EC90        36155893  1299.99         1
+   11  X6612192     SCARBOROUGH    ON    Y               WEB      601535    EC90        36341568  1299.99         1
+   12  X6611965     WINNIPEG       MB    N               IVR      601535    EC90      1135188728  1299.99         1
+

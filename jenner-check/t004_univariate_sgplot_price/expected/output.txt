@@ -1,0 +1,64 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Price
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                      135.569000    Sum Observations         2711.380000
+Std Deviation             217.053204    Variance                47112.093273
+Skewness                    2.646953    Kurtosis                    6.150639
+Uncorrected SS        1262708.847400    Corrected SS           895129.772180
+Coeff Variation           160.105337    Std Error Mean             48.534572
+
+           Basic Statistical Measures            
+
+Location              Variability                
+--------  ----------  -------------  ------------
+Mean      135.569000  Std Deviation    217.053204
+Median     55.750000  Variance       47112.093273
+Mode               .  Range            780.030000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       19.960000
+1%           19.960000
+5%           21.225000
+10%          22.725000
+25% Q1       35.710000
+50% Median   55.750000
+75% Q3       99.495000
+90%         474.975000
+95%         749.990000
+99%         799.990000
+100% Max    799.990000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+19.960000        20   99.990000         8
+22.490000         6  129.990000         3
+22.960000        17  249.960000        16
+23.960000        15  699.990000         4
+29.920000         7  799.990000        10
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.793246    Pr > |t|    0.0116
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+Source     Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+IVR                4     20.00            4        20.00
+REGULAR            4     20.00            8        40.00
+WEB               12     60.00           20       100.00

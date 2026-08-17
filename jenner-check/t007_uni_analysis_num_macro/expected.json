@@ -1,0 +1,25 @@
+{
+  "_captured_at": "2026-08-17T09:51:00Z",
+  "_captured_run_id": "r_1bc8bcb139694eee9d0cc4ba3b2b9662",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote MergedRecords (10 rows, 2 columns).",
+    "NOTE: Option TITLE changed to THIS IS HISTOGRAM FOR Price.",
+    "NOTE: Option TITLE changed to THIS IS UNIVARIATE ANALYSIS FOR Price IN MergedRecords.",
+    "NOTE: Option TITLE changed to THIS IS UNIVARIATE ANALYSIS FOR Quantity IN MergedRecords.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "THIS IS UNIVARIATE ANALYSIS FOR Price IN MergedRecords",
+    "The MEANS Procedure"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

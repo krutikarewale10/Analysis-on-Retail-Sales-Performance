@@ -1,0 +1,57 @@
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+Category    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+B                   1      5.56            1         5.56
+C                   4     22.22            5        27.78
+E                   1      5.56            6        33.33
+F                   3     16.67            9        50.00
+H                   1      5.56           10        55.56
+J                   2     11.11           12        66.67
+K                   4     22.22           16        88.89
+M                   2     11.11           18       100.00
+
+        The ANOVA Procedure        
+      Class Level Information      
+
+Class       Levels  Values         
+--------  --------  ---------------
+Source           3  IVR REGULAR WEB
+
+Number of Observations Read        18
+Number of Observations Used        18
+
+Dependent Variable: Price
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+Source                   2     140037.4005      70018.7002       1.41     0.2741
+Error                   15     743513.3088      49567.5539          .          .
+Corrected Total         17     883550.7093                          .          .
+
+R-Square: 0.1585  Root MSE: 222.6377  Mean: 151.8178
+
+
+
+        The ANOVA Procedure        
+      Class Level Information      
+
+Class       Levels  Values         
+--------  --------  ---------------
+Category         8  B C E F H J K M
+
+Number of Observations Read        18
+Number of Observations Used        18
+
+Dependent Variable: Price
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+Category                 7     480006.9430      68572.4204       1.70     0.2155
+Error                   10     403543.7663      40354.3766          .          .
+Corrected Total         17     883550.7093                          .          .
+
+R-Square: 0.5433  Root MSE: 200.8840  Mean: 151.8178
+
+

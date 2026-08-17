@@ -1,0 +1,28 @@
+                                              THIS IS HISTOGRAM FOR Price
+
+                                          THIS IS HORIZONTAL BOXPLOT FOR Price
+
+                                 THIS IS UNIVARIATE ANALYSIS FOR Price IN MergedRecords
+
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss     Minimum   Lower Quartile      Median           Mean   Upper Quartile     Maximum   Quartile Range   Coeff of Variation      Lower 95%      Upper 95%
+                                                                                                                                                           CL for Mean   CL for Mean
+ -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Price          10        0       33.00            74.91       80.22         202.80           229.83      699.99           154.92               116.43          33.89         371.70
+ -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                             THIS IS HISTOGRAM FOR Quantity
+
+                                        THIS IS HORIZONTAL BOXPLOT FOR Quantity
+
+                               THIS IS UNIVARIATE ANALYSIS FOR Quantity IN MergedRecords
+
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss     Minimum   Lower Quartile      Median        Mean   Upper Quartile     Maximum   Quartile Range   Coeff of Variation      Lower 95%      Upper 95%
+                                                                                                                                                        CL for Mean   CL for Mean
+ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Quantity       10        0        1.00             1.00        2.50        4.70             6.00       18.00             5.00               113.50           0.88           8.52
+ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+

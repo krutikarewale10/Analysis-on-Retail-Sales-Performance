@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T09:39:12Z",
+  "_captured_run_id": "r_28ccc961660a45afa2b60effe0ca05d8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA transaction",
+    "NOTE: Wrote transaction (12 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 10 variables",
+    "NOTE: PROC CONTENTS completed: 12 observations, 10 variables",
+    "NOTE: PROC SORT statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

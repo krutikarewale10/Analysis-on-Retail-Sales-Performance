@@ -1,0 +1,24 @@
+{
+  "_captured_at": "2026-08-17T09:45:00Z",
+  "_captured_run_id": "r_85ca94d55a8e4b3c967cfbc224b8eab5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote transaction_history (20 rows, 3 columns).",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "The UNIVARIATE Procedure",
+    "The FREQ Procedure"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

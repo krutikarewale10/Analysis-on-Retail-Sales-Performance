@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_anova_price_by_category",
+  "source_file": "UPdated.sas",
+  "source_blob_sha": "2dfa784e804d865c7da6c0277460055f9faf63dc",
+  "source_commit": "3124029c5b9d65a9727c99110b5e4046f5da54c6",
+  "notes": "Lines 127-139 of UPdated.sas: PROC FREQ on Category, then two PROC ANOVA calls testing Price by Source and Price by Category (the repo's 'test of independency' step). Kept verbatim, run against an inline sample of the repo's real merged-sales rows (CustomerID, Price, Source, Category) with enough spread across both class variables for the F-tests to be meaningful."
+}

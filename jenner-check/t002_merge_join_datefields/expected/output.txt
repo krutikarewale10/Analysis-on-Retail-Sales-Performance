@@ -1,0 +1,34 @@
+
+  Obs  ordernumber   source  category           city  prov  customerid   price  quantity           orderdate       Date
+-----  -----------  -------  --------  -------------  ----  ----------  ------  --------  ------------------  ---------
+    1  R4338593     WEB      B         HAMILTON       ON       7236714   79.99         9  01JAN2008:00:00:00  01JAN2008
+    2  X6611370     IVR      C         MISSISSAUGA    ON      24020034   49.99         6  15MAR2007:00:00:00  15MAR2007
+    3  R4338460     WEB      F         BELLEVILLE     ON       6990246      33        18  20NOV2007:00:00:00  20NOV2007
+    4  R4335022     REGULAR  E         OAKVILLE       ON      10382729  569.95         2  05MAY2008:00:00:00  05MAY2008
+    5  R4337017     REGULAR  H         OTTAWA         ON    1174637528   74.91         1  11NOV2007:00:00:00  11NOV2007
+    6  R4338020     REGULAR  B         BARRIE         ON      21497664   79.87         3  22NOV2008:00:00:00  22NOV2008
+    7  R4337709     REGULAR  K         STONY_PLAIN    AB      24342966  229.83         2  09SEP2008:00:00:00  09SEP2008
+    8  X6611461     WEB      J         PICTURE_BUTTE  AB       3692266   80.45         1  14MAY2007:00:00:00  14MAY2007
+
+  Obs  ordernumber   source  category           city  prov  customerid   price  quantity           orderdate       Date  Month
+-----  -----------  -------  --------  -------------  ----  ----------  ------  --------  ------------------  ---------  -----
+    1  R4338593     WEB      B         HAMILTON       ON       7236714   79.99         9  01JAN2008:00:00:00  01JAN2008    Jan
+    2  X6611370     IVR      C         MISSISSAUGA    ON      24020034   49.99         6  15MAR2007:00:00:00  15MAR2007    Mar
+    3  R4338460     WEB      F         BELLEVILLE     ON       6990246      33        18  20NOV2007:00:00:00  20NOV2007    Nov
+    4  R4335022     REGULAR  E         OAKVILLE       ON      10382729  569.95         2  05MAY2008:00:00:00  05MAY2008    May
+    5  R4337017     REGULAR  H         OTTAWA         ON    1174637528   74.91         1  11NOV2007:00:00:00  11NOV2007    Nov
+    6  R4338020     REGULAR  B         BARRIE         ON      21497664   79.87         3  22NOV2008:00:00:00  22NOV2008    Nov
+    7  R4337709     REGULAR  K         STONY_PLAIN    AB      24342966  229.83         2  09SEP2008:00:00:00  09SEP2008    Sep
+    8  X6611461     WEB      J         PICTURE_BUTTE  AB       3692266   80.45         1  14MAY2007:00:00:00  14MAY2007    May
+
+  Obs  ordernumber   source  category           city  prov  customerid   price  quantity           orderdate       Date  Month  Year
+-----  -----------  -------  --------  -------------  ----  ----------  ------  --------  ------------------  ---------  -----  ----
+    1  R4338593     WEB      B         HAMILTON       ON       7236714   79.99         9  01JAN2008:00:00:00  01JAN2008    Jan  2008
+    2  X6611370     IVR      C         MISSISSAUGA    ON      24020034   49.99         6  15MAR2007:00:00:00  15MAR2007    Mar  2007
+    3  R4338460     WEB      F         BELLEVILLE     ON       6990246      33        18  20NOV2007:00:00:00  20NOV2007    Nov  2007
+    4  R4335022     REGULAR  E         OAKVILLE       ON      10382729  569.95         2  05MAY2008:00:00:00  05MAY2008    May  2008
+    5  R4337017     REGULAR  H         OTTAWA         ON    1174637528   74.91         1  11NOV2007:00:00:00  11NOV2007    Nov  2007
+    6  R4338020     REGULAR  B         BARRIE         ON      21497664   79.87         3  22NOV2008:00:00:00  22NOV2008    Nov  2008
+    7  R4337709     REGULAR  K         STONY_PLAIN    AB      24342966  229.83         2  09SEP2008:00:00:00  09SEP2008    Sep  2008
+    8  X6611461     WEB      J         PICTURE_BUTTE  AB       3692266   80.45         1  14MAY2007:00:00:00  14MAY2007    May  2007
+
